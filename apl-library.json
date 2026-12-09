@@ -1,20 +1,20 @@
 {
-  "name": "slack",
-  "package": "slack",
-  "version": "1.0.0",
-  "title": "مكتبة slack — مكتبة slack للغة APL للغة APL",
-  "description": "مكتبة slack للغة APL. كلمات عربية للغة APL تلف حزمة slack.",
-  "entry": "slack_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "slack"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "slack"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-slack"
+ "name": "slack",
+ "package": "slack",
+ "version": "1.0.0",
+ "title": "مكتبة slack للغة APL",
+ "description": "مكتبة slack للغة APL. كلمات عربية للغة APL تلف حزمة slack.",
+ "entry": "slack_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "slack"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "slack"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-slack"
 }
